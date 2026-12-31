@@ -3,7 +3,7 @@
 The website of Æ Games, in association with The Standard Studios, served by GitHub Pages at
 https://thestandardstudios.github.io/.
 
-- `/` — the studio, The Long Hundred and Lil' Bit: Lost in Sprays.
+- `/` — the studio, The Long Hundred, Lil' Bit: Lost in Sprays and AKTUN.
 - `/privacy/` — The Long Hundred's privacy policy (App Store Connect's Privacy Policy URL).
 - `/support/` — The Long Hundred's support page (App Store Connect's Support URL).
 - `/lil-bit/privacy/` — the privacy policy of Lil' Bit: Lost in Sprays.
